@@ -23,25 +23,33 @@
         <?php include "../common-php/hero/videos/en.html"; ?>
         <!-- /COMMON-HERO -->
 
-        <!-- COMMON-ABOUT -->
+        <!-- COMMON-VIDEO -->
         <?php include "../common-php/videos/main-videos-barcelona-en.html"; ?>
-        <!-- /COMMON-ABOUT -->
+        <!-- /COMMON-VIDEO -->
 
-        <!-- COMMON-ABOUT -->
+        <!-- COMMON-VIDEO -->
         <?php include "../common-php/videos/video-cant-help-falling-in-love-almiral-de-la-font-en.html"; ?>
-        <!-- /COMMON-ABOUT -->
+        <!-- /COMMON-VIDEO -->
+
+        <!-- COMMON-VIDEO -->
+        <?php include "../common-php/videos/video-sunny-live-villa-almanita-en.html"; ?>
+        <!-- /COMMON-VIDEO -->
+
+        <!-- COMMON-VIDEO -->
+        <?php include "../common-php/videos/video-stand-by-me-live-villa-almanita-en.html"; ?>
+        <!-- /COMMON-VIDEO -->
 
         <!-- COMMON-PRICING -->
         <?php include "../common-php/pricing/en.html"; ?>
         <!-- /COMMON-PRICING -->
 
-        <!-- COMMON-ABOUT -->
+        <!-- COMMON-VIDEO -->
         <?php include "../common-php/videos/main-videos-emporda-en.html"; ?>
-        <!-- /COMMON-ABOUT -->
+        <!-- /COMMON-VIDEO -->
 
-        <!-- COMMON-ABOUT -->
+        <!-- COMMON-VIDEO -->
         <?php include "../common-php/videos/main-videos-sitges-en.html"; ?>
-        <!-- /COMMON-ABOUT -->
+        <!-- /COMMON-VIDEO -->
 
         <!-- COMMON-CONTACT -->
         <?php include "../common-php/contact/en.html"; ?>
